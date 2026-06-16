@@ -1,0 +1,25 @@
+# Python bytecode files and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Environment configurations
+.env
+.flaskenv
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
